@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shilpi | Web Developer Portfolio</title>
+  <meta name="description" content="Shilpi, front-end web developer with a BCA degree and currently pursuing MCA at IGNOU. Skilled in HTML, CSS, JavaScript and React.js. View projects, skills and contact details.">
+  <meta name="author" content="Shilpi">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a href="#top" class="brand">Shilpi</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="navLinks" class="nav-links" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-role">Front-End Web Developer</p>
+          <h1>Hi, I'm Shilpi.<br>I build clean, responsive websites.</h1>
+          <p class="hero-text">Front-end developer with a BCA degree (2026), currently pursuing an MCA at Indira Gandhi National Open University. I build responsive, user-friendly web applications with HTML, CSS, JavaScript and React.js, and have deployed multiple live projects, including an API-driven recipe app.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View projects</a>
+            <a href="Shilpi_Resume.pdf" class="btn btn-outline" download>Download resume</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Quick facts">
+          <dl>
+            <div><dt>Location</dt><dd>Budaun, Uttar Pradesh</dd></div>
+            <div><dt>Education</dt><dd>BCA (2026), MCA pursuing at IGNOU</dd></div>
+            <div><dt>Looking for</dt><dd>Entry-level Web Developer role</dd></div>
+            <div><dt>Live projects</dt><dd>Multiple deployed</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2>About me</h2>
+        <p>I am a front-end developer with a Bachelor of Computer Applications degree, and I am now pursuing a Master of Computer Applications at Indira Gandhi National Open University (IGNOU), where I enrolled in 2026. I focus on building fast, accessible and mobile-friendly web interfaces, with clean code and close attention to detail.</p>
+        <p>My work includes JavaScript-driven applications, integration of live REST API data and accurate recreations of real e-commerce layouts. Many of these projects are deployed and publicly available. I am looking for an entry-level Web Developer role where I can contribute to a team, learn from experienced engineers and deliver quality work.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>Technical skills</h2>
+        <div class="skills-grid">
+          <article class="skill">
+            <h3>HTML5 and CSS3</h3>
+            <p>Semantic markup, Flexbox, Grid, responsive design, cross-browser compatibility.</p>
+          </article>
+          <article class="skill">
+            <h3>JavaScript (ES6+)</h3>
+            <p>DOM manipulation, event handling, Fetch API, local storage.</p>
+          </article>
+          <article class="skill">
+            <h3>React.js</h3>
+            <p>Component-based UI, hooks, state management, props.</p>
+          </article>
+          <article class="skill">
+            <h3>Java and DSA</h3>
+            <p>Core Java, object-oriented concepts, data structures and problem solving.</p>
+          </article>
+          <article class="skill">
+            <h3>SQL / MySQL</h3>
+            <p>Database design, CRUD operations and queries.</p>
+          </article>
+          <article class="skill">
+            <h3>WordPress</h3>
+            <p>Website development, theme customization, content management.</p>
+          </article>
+        </div>
+        <p class="tools"><strong>Tools:</strong> Git, GitHub, VS Code, Chrome DevTools, Mobile-first responsive design</p>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects">
+
+          <article class="project">
+            <h3>Recipe Wallah</h3>
+            <p class="stack">HTML, CSS, JavaScript, REST API</p>
+            <p>A responsive recipe finder that lets users search meals by name, discover random recipes and view full cooking details using live data from TheMealDB API.</p>
+            <ul>
+              <li>Integrated the REST API with Fetch and async/await for search, random and detail views.</li>
+              <li>Built a modal with ingredients, measurements, instructions, category, cuisine and video or source links.</li>
+              <li>Used event delegation and dynamic rendering with loading, error and empty-result states.</li>
+            </ul>
+            <div class="links">
+              <a href="https://recipe-wallah-byshilpi.netlify.app/" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/Shilpy68-code/recipe-wallah-byshilpi" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <h3>Smart Makeup Price Comparator</h3>
+            <p class="stack">HTML, CSS, JavaScript</p>
+            <p>A web app that compares makeup product prices across platforms so shoppers can make informed buying decisions.</p>
+            <ul>
+              <li>Built a dynamic comparison interface with real-time filtering and search.</li>
+              <li>Designed a responsive layout using CSS Grid and Flexbox.</li>
+              <li>Applied DOM manipulation to drive the UI from data.</li>
+            </ul>
+            <div class="links">
+              <a href="https://shilpy-comparatorhub.netlify.app/" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/Shilpy68-code/smart-makeup-price-comparator" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <h3>Nykaa Front-End Clone</h3>
+            <p class="stack">HTML, CSS</p>
+            <p>A close replica of the Nykaa website that recreates a real e-commerce layout and navigation.</p>
+            <ul>
+              <li>Built the header, search bar, hero banner, category sections, product grids and footer.</li>
+              <li>Used Flexbox, Grid and hover effects for consistent alignment.</li>
+              <li>Works across mobile, tablet and desktop screens.</li>
+            </ul>
+            <div class="links">
+              <a href="https://shilpy-nyka-clone.netlify.app" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/Shilpy68-code/nykaa-clone" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <h3>Amazon India Front-End Clone</h3>
+            <p class="stack">HTML, CSS</p>
+            <p>A front-end replica of the Amazon India homepage focused on layout accuracy and responsive behavior.</p>
+            <ul>
+              <li>Recreated the navbar, hero banner, category cards, product grids and footer.</li>
+              <li>Added custom styling and hover animations.</li>
+              <li>Fully responsive across mobile, tablet and desktop.</li>
+            </ul>
+            <div class="links">
+              <a href="https://amazon-clone-shilpi.netlify.app/" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/Shilpy68-code/amazon-clone" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section alt">
+      <div class="container narrow">
+        <h2>Education</h2>
+        <article class="edu">
+          <h3>Master of Computer Applications (MCA)</h3>
+          <p>Indira Gandhi National Open University (IGNOU)</p>
+          <p class="stack">Pursuing, enrolled in 2026</p>
+        </article>
+        <article class="edu">
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p>Budaun Institute of Management and Technology, MJPRU, Bareilly</p>
+          <p class="stack">Graduating 2026</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container narrow contact">
+        <h2>Get in touch</h2>
+        <p>I am open to entry-level web developer roles and collaborations. If you have an opportunity or would like to discuss my work, I would be glad to hear from you.</p>
+        <a class="btn btn-primary" href="mailto:shilpydwivedi21@gmail.com">shilpydwivedi21@gmail.com</a>
+        <ul class="contact-links">
+          <li><a href="https://www.linkedin.com/in/shilpi-dwivedi-6a5a37375" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/Shilpy68-code" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Shilpi. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
